@@ -236,7 +236,7 @@ const SCRIPTS = {
   demo: { name: "Demo", goal: "Goal: get a yes. They should talk most of it.", lines: [
     ["Questions", "How many people DM you in a normal week? Who answers them, and how fast? What's one client worth to you?"],
     ["Show them", "Grab your phone, open Instagram, and DM the word SETTER to @setfyai. Try to trip it up."],
-    ["Price", "It's $500 to build it in your voice and $100 a month. Then stop talking."]] },
+    ["Price", "It's $500 to build it in your voice, your first month's free, then it's $100 a month. Then stop talking."]] },
 };
 function employeeScripts() {
   const script = SCRIPTS[state.script];
@@ -285,7 +285,7 @@ function clientChats() {
       h("ol", { class: "messages" }, chat.messages.map(([who, text]) => h("li", { "data-from": who }, from[who] ? h("span", { class: "small" }, from[who]) : null, h("p", {}, text))))))];
 }
 const clientCalls = () => [heading("Booked calls", "These are on your calendar too."), callTable()];
-const clientPlan = () => [heading("My plan"), panel(null, facts([["Monthly price", "$100"], ["Setup", "$500, paid"], ["Next payment", "Jan 6"], ["Contract", "Month to month, cancel anytime"]])), h("p", {}, "Need something changed? Email hello@setfyai.com.")];
+const clientPlan = () => [heading("My plan"), panel(null, facts([["Setup", "$500, paid, yours to keep"], ["First month", "Free"], ["Monthly price", "$100, keeps your setter running"], ["Next payment", "Jan 6"], ["Contract", "Month to month, cancel anytime"]])), h("p", {}, "Need something changed? Email hello@setfyai.com.")];
 
 /* Owner */
 const closerTable = () => table(["Closer", "Dials today", "Pickups", "Demos today", "Demos this week"], DATA.team.map((person) => row([person.name, ...["dials", "pickups", "booked", "week"].map((key) => String(person[key]))])));
