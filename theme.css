@@ -1,0 +1,46 @@
+/* Every color, font and corner lives here, once for light and once for dark.
+   Restyling the app means editing this file and nothing else. */
+:root {
+  --bg: #f4f4f2;
+  --surface: #ffffff;
+  --hover: #f0f0ed;
+  --line: #dcdcd8;
+  --line-strong: #b9b9b4;
+  --ink: #161616;
+  --muted: #5c5c59;
+  --button: #161616;
+  --button-hover: #333331;
+  --button-text: #ffffff;
+  /* Green is money and booked calls. Amber is "a person has to do something". */
+  --good: #1a6a41;
+  --alert: #855300;
+  --alert-soft: #fdf4df;
+  --alert-line: #e6c987;
+  /* The sidebar stays black in both, so the logo never has to change. */
+  --rail: #121212;
+  --rail-ink: #f7f7f5;
+  --rail-muted: #a8a8a4;
+  --rail-hover: #242424;
+  --rail-line: #2c2c2c;
+  --font: "Public Sans", "Helvetica Neue", Arial, sans-serif;
+  --radius: 6px;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #131413;
+  --surface: #1c1d1c;
+  --hover: #262726;
+  --line: #333432;
+  --line-strong: #545552;
+  --ink: #f2f2ef;
+  --muted: #adaea9;
+  --button: #f2f2ef;
+  --button-hover: #ffffff;
+  --button-text: #161616;
+  --good: #73cf9a;
+  --alert: #f0bb55;
+  --alert-soft: #29220f;
+  --alert-line: #5c4a1c;
+  --rail: #0a0a0a;
+  color-scheme: dark;
+}
